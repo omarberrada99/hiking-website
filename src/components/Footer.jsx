@@ -8,7 +8,7 @@ const Footer = () => {
         <div className='container mx-auto px-4'>
         <div className='grid grid-cols-1 md:grid-cols-3 gap-8'>
             <div>
-                <h2 className='text-2xl font-bold mb-4'>Ghodfi adventures</h2>
+                <h2 className='text-2xl font-bold mb-4'>GALZ Experiences</h2>
                 <p className='mb-4'>Your trusted partner for unforgettable hiking and cultural experiences across Morocco. Explore the mountains, connect with nature, and discover the heart of Berber heritage.</p>
             </div>
             <div className='flex flex-col md:items-center'>
@@ -26,14 +26,14 @@ const Footer = () => {
                     <a href="https://www.facebook.com/people/Ghodfi-Adil/100064930331461/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
                       <FaFacebookF size={24} className='text-blue-500 hover:text-blue-600 cursor-pointer' />
                     </a>
-                    <a href="https://www.instagram.com/ghodfi_adventures_sports/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                    <a href="https://www.instagram.com/galz.experiences/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
                       <FaInstagram size={24} className='text-pink-500 hover:text-pink-600 cursor-pointer' />
                     </a>
                 </div>
             </div>
         </div>
         <div className='flex justify-between mt-8 border-t border-gray-700 pt-4'>
-            <p>&copy; 2025 Ghodfi adventures. All rights reserved. </p>
+            <p>&copy; 2025 GALZ Experiences. All rights reserved. </p>
         </div>
         </div>
         
